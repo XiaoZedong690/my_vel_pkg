@@ -1,8 +1,7 @@
-cat<<'EOF'>.gitignore
 build/
 install/
 log/
 *.pyc
 __pycache__/
 .vscode/
-EOF
+.DS_Store
